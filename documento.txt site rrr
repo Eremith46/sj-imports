@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SJ Imports</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f5f7fb;
+}
+header{
+    background:#0d47a1;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+header h1{
+    margin:0;
+}
+.container{
+    max-width:1000px;
+    margin:auto;
+    padding:20px;
+}
+.card{
+    background:white;
+    border-radius:12px;
+    padding:15px;
+    margin:15px 0;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+}
+h2{
+    color:#0d47a1;
+}
+.btn{
+    display:inline-block;
+    background:#0d47a1;
+    color:white;
+    padding:12px 18px;
+    border-radius:8px;
+    text-decoration:none;
+    margin-top:10px;
+    font-weight:bold;
+}
+.btn:hover{
+    background:#1565c0;
+}
+footer{
+    text-align:center;
+    padding:20px;
+    color:#555;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SJ Imports</h1>
+    <p>📱 Smartphones • 🎧 Acessórios • 🚚 Enviamos para todo Brasil</p>
+</header>
+
+<div class="container">
+
+<h2>📱 Smartphones</h2>
+
+<div class="card">
+<h3>Redmi Note 13 5G</h3>
+<p>✔️ 256GB<br>✔️ Tela AMOLED<br>✔️ Lacrado com garantia</p>
+<p><strong>R$ 1.399</strong></p>
+<a class="btn" href="https://wa.me/5583991249900?text=Olá%20vim%20pela%20SJ%20Imports%20e%20quero%20o%20Redmi%20Note%2013">Comprar no WhatsApp</a>
+</div>
+
+<div class="card">
+<h3>Poco X6 5G</h3>
+<p>✔️ 256GB<br>✔️ Alto desempenho<br>✔️ Ideal para jogos</p>
+<p><strong>R$ 1.699</strong></p>
+<a class="btn" href="https://wa.me/5583991249900?text=Olá%20quero%20o%20Poco%20X6">Comprar no WhatsApp</a>
+</div>
+
+<div class="card">
+<h3>Samsung A15 5G</h3>
+<p>✔️ 128GB<br>✔️ Bateria forte<br>✔️ Lacrado</p>
+<p><strong>R$ 1.199</strong></p>
+<a class="btn" href="https://wa.me/5583991249900?text=Olá%20quero%20o%20Samsung%20A15">Comprar no WhatsApp</a>
+</div>
+
+<h2>🎧 Acessórios</h2>
+
+<div class="card">
+<h3>Carregador Turbo 33W</h3>
+<p>✔️ Original<br>✔️ Carregamento rápido</p>
+<p><strong>R$ 89</strong></p>
+<a class="btn" href="https://wa.me/5583991249900?text=Olá%20quero%20o%20Carregador%20Turbo">Comprar no WhatsApp</a>
+</div>
+
+<div class="card">
+<h3>Fone Bluetooth Pro</h3>
+<p>✔️ Som potente<br>✔️ Touch<br>✔️ Bateria longa</p>
+<p><strong>R$ 79</strong></p>
+<a class="btn" href="https://wa.me/5583991249900?text=Olá%20quero%20o%20Fone%20Bluetooth">Comprar no WhatsApp</a>
+</div>
+
+<div class="card">
+<h3>Capinha Premium</h3>
+<p>✔️ Várias cores<br>✔️ Alta proteção</p>
+<p><strong>R$ 29</strong></p>
+<a class="btn" href="https://wa.me/5583991249900?text=Olá%20quero%20Capinha">Comprar no WhatsApp</a>
+</div>
+
+</div>
+
+<footer>
+SJ Imports © 2026 • Pedido final pelo WhatsApp
+</footer>
+
+</body>
+</html>
